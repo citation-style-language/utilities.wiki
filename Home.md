@@ -10,4 +10,4 @@ This repository contains scripts and files for handling CSL styles, including:
   * Saxon: XSLT processor, ships with Jing
   * Trang: schema converter, used to convert RELAX NG Compact schemas to RELAX NG XML, see [[http://code.google.com/p/jing-trang/]]
 * **update-locales.xsl** and **locale.sh**: XSLT stylesheet and bash script to convert CSL 0.8.1 locale files to the 1.0 format
-* **make-depedent.sh**: bash script to make a CSL 1.0 dependent style. For making batches of dependent styles.
+* **make-dependent.sh**: bash script to make a CSL 1.0 dependent style. For making batches of dependent styles.
