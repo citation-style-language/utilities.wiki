@@ -24,6 +24,8 @@ The style ID must match the concatenation of the string "http://www.zotero.org/s
 
 For dependent styles, the value of the href attribute on cs:link with the rel attribute set to "independent-parent" must match the "self" link of an independent style. For independent styles, the value of the href attribute on cs:link with the rel attribute set to "template" must match the "self" link of another independent style.
 
+4b) The value of "citation-format" on cs:category must be the same between an independent style and its parent.
+
 5) Dependent and independent styles may not share the same file name.
 
 As dependent and independent styles are stored in separate directories, name conflicts can occur and must be resolved.
