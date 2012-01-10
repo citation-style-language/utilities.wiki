@@ -20,9 +20,9 @@ After these changes, the style file name should consist solely of lowercase roma
 
 The style ID must match the concatenation of the string "http://www.zotero.org/styles/" and the style file name without ".csl" extension, e.g. "http://www.zotero.org/styles/energy-and-fuels". This string must also be used for the value of the href attribute on cs:link if the rel attribute is set to "self" (a "self" link is required for independent styles, but not for dependent styles).
 
-4) Dependent styles need a parent
+4) Dependent styles need a parent, and templates must exist
 
-The value of the href attribute on cs:link with the rel attribute set to "independent-parent" must match the "self" link of an independent style.
+For dependent styles, the value of the href attribute on cs:link with the rel attribute set to "independent-parent" must match the "self" link of an independent style. For independent styles, the value of the href attribute on cs:link with the rel attribute set to "template" must match the "self" link of another independent style.
 
 5) Dependent and independent styles may not share the same file name.
 
