@@ -33,3 +33,5 @@ As dependent and independent styles are stored in separate directories, name con
 7) There should be a "documentation" link.
 
 8) The citation-format attribute is used only once. If citations render the "citation-number" variable, its value must be "numeric", and vice versa.
+
+9) The style should be (re)indented with 2 spaces per indentation level.
