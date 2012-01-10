@@ -7,6 +7,7 @@ In addition to validating styles against the CSL schema, there are a few more qu
 *Titles*: journal titles and names of publishers should preferably be written out in full. Commonly used acronyms can be included between parentheses, e.g. "American Society for Microbiology (ASM)". Additional descriptors can also be added between parentheses, such as style variants and localizations, e.g. "Chicago Manual of Style (author-date, German)". Diacritics may be used ("Associação Brasileira de Normas Técnicas (ABNT)").
 
 *File Names*: should be based on the style title, with the following modifications:
+
 * drop text between parentheses, along with any bordering spaces ("American Society for Microbiology (ASM)" becomes "American Society for Microbiology")
 * drop diacritics ("Kölner Zeitschrift für Soziologie und Sozialpsychologie" becomes "Kolner Zeitschrift fur Soziologie und Sozialpsychologie")
 * replace spaces with hyphens ("Kolner-Zeitschrift-fur-Soziologie-und-Sozialpsychologie")
