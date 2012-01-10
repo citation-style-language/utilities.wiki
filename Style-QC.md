@@ -1,6 +1,6 @@
 In addition to validating styles against the CSL schema, there are a few more quality control steps that should be taken when adding styles to the style repository. A proper QC workflow would consist of:
 
-1) Validate all styles against the CSL schema. If a validator is used that doesn't support embedded Schematron rules (like Jing), the Schematron rules should be extracted and used separately for additional validation. https://github.com/citation-style-language/utilities/blob/master/update-styles.sh contains code showing how to do this.
+1) Validate all styles against the CSL schema. If a validator is used that doesn't support embedded Schematron rules (like Jing), the Schematron rules should be extracted and used separately for additional validation. https://github.com/citation-style-language/utilities/blob/master/update-styles.sh contains code showing how to do this. The Schematron rules catch styles that call undefined macros.
 
 2) Check naming of styles
 
